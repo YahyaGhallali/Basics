@@ -19,6 +19,9 @@ def health():
 def get_discount(price: float, percent: float):
     try:
         final_price = calculate_discount(price, percent)
+        print(
+            f"Calculated Price Original, Percent and Final: original={price}, percent={percent}, final={final_price}"
+        )
         return {"original": price, "percent": percent, "final": final_price}
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
