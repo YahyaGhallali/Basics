@@ -19,7 +19,7 @@ def test_calculate_discount_invalid():
 def test_health_endpoint():
     res = client.get("/health")
     assert res.status_code == 200
-    assert res.json() == {"status": "ok"}
+    assert res.json() == {"status": "Tout est bon"}
 
 
 def test_discount_endpoint():
