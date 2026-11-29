@@ -1,10 +1,10 @@
 name: CI
 
 on:
-  push:
-    branches: [main, new-feature]
+  # push:
+  #   branches: [main]
   pull_request:
-    branches: [main]
+    branches: [main, new-feature, brand-new-feature]
 
 jobs:
   test-and-build:
