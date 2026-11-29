@@ -12,7 +12,7 @@ def calculate_discount(price: float, percent: float) -> float:
 
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "Tout est bon"}
 
 
 @app.get("/discount")
