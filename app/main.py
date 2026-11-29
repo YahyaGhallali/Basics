@@ -20,7 +20,7 @@ def get_discount(price: float, percent: float):
     try:
         final_price = calculate_discount(price, percent)
         print(
-            f"Calculated discount: original={price}, percent={percent}, final={final_price}"
+            f"Calculated Price Original, Percent and Final: original={price}, percent={percent}, final={final_price}"
         )
         return {"original": price, "percent": percent, "final": final_price}
     except ValueError as e:
